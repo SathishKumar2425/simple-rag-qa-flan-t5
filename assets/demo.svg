@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="184" viewBox="0 0 760 184"><rect width="760" height="184" rx="8" fill="#1e1e2e"/>
+<text x="16" y="28" font-family="Menlo,Consolas,monospace" font-size="13" fill="#a6e3a1" xml:space="preserve">$ python rag.py &quot;How do I avoid overfitting?&quot;</text>
+<text x="16" y="48" font-family="Menlo,Consolas,monospace" font-size="13" fill="#cdd6f4" xml:space="preserve">Retrieved chunks:</text>
+<text x="16" y="68" font-family="Menlo,Consolas,monospace" font-size="13" fill="#cdd6f4" xml:space="preserve">  [0.20] Overfitting means a model learns the training data too closely, including its no...</text>
+<text x="16" y="88" font-family="Menlo,Consolas,monospace" font-size="13" fill="#cdd6f4" xml:space="preserve">  [0.00] Transfer learning starts from a model trained on a large dataset and adapts it t...</text>
+<text x="16" y="108" font-family="Menlo,Consolas,monospace" font-size="13" fill="#cdd6f4" xml:space="preserve">Answer: a model learns the training data too closely, including its noise</text>
+<text x="16" y="128" font-family="Menlo,Consolas,monospace" font-size="13" fill="#cdd6f4" xml:space="preserve"></text>
+<text x="16" y="148" font-family="Menlo,Consolas,monospace" font-size="13" fill="#a6e3a1" xml:space="preserve">$ python rag.py &quot;How do I avoid overfitting?&quot; --no-context</text>
+<text x="16" y="168" font-family="Menlo,Consolas,monospace" font-size="13" fill="#cdd6f4" xml:space="preserve">Answer (no retrieval): Wearing a t-shirt is a good way to avoid overfitting.</text>
+</svg>
