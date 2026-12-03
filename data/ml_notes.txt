@@ -1,0 +1,15 @@
+Data leakage happens when information from outside the training set is used to build the model. A common example is fitting a scaler on the full dataset before the train/test split. The test data then influences the scaling values, so the test score looks better than it will be on new data. The fix is to split first, fit the scaler on the training set only, and then apply it to the test set.
+
+Overfitting means a model learns the training data too closely, including its noise. The sign is that training loss keeps falling while validation loss starts to rise. Common fixes are early stopping, dropout, weight decay, data augmentation, and collecting more data.
+
+Underfitting means the model is too simple to learn the pattern in the data. Both training and validation error stay high. Fixes include using a larger model, adding useful features, and training for longer.
+
+Cross-entropy is the standard loss for classification. For a multi-class problem with one correct class, the model uses a softmax output and categorical cross-entropy loss. For a two-class problem it uses a sigmoid output and binary cross-entropy. Mean squared error is a poor choice for classification because its gradients are small when the model is confidently wrong.
+
+Precision is the share of predicted positives that are truly positive. Recall is the share of true positives that the model finds. The F1 score is the harmonic mean of precision and recall. On imbalanced data, accuracy can be misleading, so precision, recall, and F1 should be checked.
+
+A train, validation, and test split keeps three jobs apart. The training set fits the model. The validation set is used to tune settings such as the learning rate. The test set is used once at the end to estimate how the model will do on new data.
+
+Retrieval-augmented generation, or RAG, gives a language model extra text at question time. The system first retrieves the passages most related to the question, then puts them in the prompt, and the model answers using that text. This helps the answer stay grounded in known documents and lets you update knowledge without retraining.
+
+Transfer learning starts from a model trained on a large dataset and adapts it to a new task. In image work, a CNN pretrained on ImageNet is often fine-tuned on a small medical dataset. This usually needs less data and less training time than training from scratch.
